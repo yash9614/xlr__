@@ -8,6 +8,12 @@
 
 ---
 
+## 25-Day Excel Tracker
+
+For a day-by-day plan built from the phases above, see the [Excel Tracker: 25-Day Plan](excel_tracker.md). It covers Day 1 to Day 25 with source files, specific concepts and formulas, hands-on must-dos, interview questions with answers, and a pathway to production-level Excel.
+
+---
+
 ## What to Skip / Deprioritize
 
 - Heavy VBA / macros for everyday data cleaning (prefer **Power Query**)

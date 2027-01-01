@@ -22,6 +22,7 @@ Days are numbered **Day 1** to **Day 25** with no calendar dates, so you can sta
 - **Concepts** are checkboxes too: tick a concept once you can explain it and use it in a formula or tool without looking it up.
 - **Interview questions** have the answer hidden in a toggle. Try first, then click to reveal.
 - The checkboxes in the [Production Excel Standards](#production-excel-standards--must-do-checklist) section at the bottom are a reference checklist and are not counted in the progress table.
+- Extra practice: [Additional practice datasets](practice_datasets.md) lists larger files from [yash9614/dapz](https://github.com/yash9614/dapz). At the end, sign off with the one-page [Production Workbook Checklist](production_workbook_checklist.md) and try the [scenario interview prompts](#scenario-interview-prompts-choosing-the-right-tool). The extra must-dos and interview questions added for these are counted in the progress table.
 
 **What the material covers**
 
@@ -37,6 +38,8 @@ Days are numbered **Day 1** to **Day 25** with no calendar dates, so you can sta
 | What-if and protection | Sheets *Goal Seek*, *Solver*, *Data Table*, *Scenarios*, *Worksheet Protection* in [Excel-103-Advanced-ExerciseFile-01.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel-103-Advanced-ExerciseFile-01.xlsx) | Days 14, 20 |
 | VBA (secondary) | `COM-*.xlsm`, [QuarterlyReport.xlsm](https://github.com/yash9614/xlr__/blob/main/QuarterlyReport.xlsm), [SortingRecords.xlsm](https://github.com/yash9614/xlr__/blob/main/SortingRecords.xlsm), [ExcelMacrosAndVBA-PP.pptx](https://github.com/yash9614/xlr__/blob/main/ExcelMacrosAndVBA-PP.pptx), [AddSheetError-Solution-01.txt](https://github.com/yash9614/xlr__/blob/main/AddSheetError-Solution-01.txt) | Day 21 |
 | Python in Excel (optional) | [Excel-103-Python-01.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel-103-Python-01.xlsx) | Day 21 |
+
+| Extra datasets (dapz, optional) | [FoodMart CSV files](practice_datasets.md#1-foodmart-csv-files-star-schema), [NYCCollisions.xlsx](practice_datasets.md#2-nyccollisionsxlsx-large-pivottable-practice), [PivotTable Case Studies](practice_datasets.md#3-pivottable-case-studies-workbook), [LAXFlights.xlsx](practice_datasets.md#4-laxflightsxlsx-lookups-and-pivottables) | Days 11, 12, 18, 21, 25 |
 
 Duplicate copies in the repo: `AutomateSumFunction (1).xlsx`, `InsertingAndFormattingText (1).xlsx`, `CustomersOrders-01 (1).accdb`, `Orders_2025-10 (1).csv`, `Orders_2025-11 (1).csv` and `Orders_2025-12 (1).csv`. The three `(1)` CSVs are byte-identical to the originals; the other `(1)` copies differ slightly. Use the originals unless a day says otherwise.
 
@@ -54,22 +57,23 @@ Duplicate copies in the repo: `AutomateSumFunction (1).xlsx`, `InsertingAndForma
 | [Day 8](#day-8-text-functions-and-cleaning-text) | 3. Core formulas & lookups | 0 / 6 | 0 / 7 | 0 / 4 |  |
 | [Day 9](#day-9-lookups-vlookup-hlookup-indexmatch-and-xlookup) | 3. Core formulas & lookups | 0 / 6 | 0 / 6 | 0 / 5 |  |
 | [Day 10](#day-10-date-and-time-functions) | 3. Core formulas & lookups | 0 / 6 | 0 / 7 | 0 / 4 |  |
-| [Day 11](#day-11-pivottables-building-summarizing-and-grouping) | 4. PivotTables & charts | 0 / 6 | 0 / 7 | 0 / 4 |  |
-| [Day 12](#day-12-pivottable-dashboards-slicers-timelines-calculated-fields-and-pivotcharts) | 4. PivotTables & charts | 0 / 5 | 0 / 7 | 0 / 4 |  |
+| [Day 11](#day-11-pivottables-building-summarizing-and-grouping) | 4. PivotTables & charts | 0 / 7 | 0 / 7 | 0 / 4 |  |
+| [Day 12](#day-12-pivottable-dashboards-slicers-timelines-calculated-fields-and-pivotcharts) | 4. PivotTables & charts | 0 / 6 | 0 / 7 | 0 / 4 |  |
 | [Day 13](#day-13-charts-that-communicate-and-presenting-results) | 4. PivotTables & charts | 0 / 6 | 0 / 8 | 0 / 4 |  |
 | [Day 14](#day-14-formula-auditing-protection-and-named-ranges) | 5. Auditing & what-if | 0 / 5 | 0 / 6 | 0 / 4 |  |
 | [Day 15](#day-15-dynamic-arrays-filter-unique-sort-sortby-sequence-and-spill-ranges) | 6. Dynamic arrays | 0 / 6 | 0 / 7 | 0 / 4 |  |
 | [Day 16](#day-16-power-query-basics-importing-text-csv-and-excel-sources) | 7. Power Query | 0 / 5 | 0 / 7 | 0 / 4 |  |
 | [Day 17](#day-17-power-query-cleaning-and-transforming) | 7. Power Query | 0 / 6 | 0 / 7 | 0 / 4 |  |
-| [Day 18](#day-18-power-query-append-merge-folder-imports-and-refresh) | 7. Power Query | 0 / 6 | 0 / 7 | 0 / 4 |  |
+| [Day 18](#day-18-power-query-append-merge-folder-imports-and-refresh) | 7. Power Query | 0 / 8 | 0 / 7 | 0 / 4 |  |
 | [Day 19](#day-19-production-power-query-parameters-staging-queries-data-quality-checks-and-m-basics) | 7. Power Query | 0 / 6 | 0 / 7 | 0 / 4 |  |
 | [Day 20](#day-20-what-if-analysis-goal-seek-solver-data-tables-and-scenario-manager) | 5. Auditing & what-if | 0 / 6 | 0 / 7 | 0 / 4 |  |
-| [Day 21](#day-21-power-pivot-the-data-model-and-basic-dax-plus-vba-and-python-awareness) | 8. Data Model & DAX | 0 / 7 | 0 / 9 | 0 / 5 |  |
+| [Day 21](#day-21-power-pivot-the-data-model-and-basic-dax-plus-vba-and-python-awareness) | 8. Data Model & DAX | 0 / 10 | 0 / 9 | 0 / 8 |  |
 | [Day 22](#day-22-production-workbook-architecture-and-advanced-formulas-let-lambda) | 9. Production & governance | 0 / 6 | 0 / 7 | 0 / 4 |  |
 | [Day 23](#day-23-capstone-end-to-end-production-orders-report) | 9. Production & governance | 0 / 7 | 0 / 6 | 0 / 4 | Capstone |
 | [Day 24](#day-24-auditing-performance-tuning-governance-and-version-hygiene) | 9. Production & governance | 0 / 7 | 0 / 7 | 0 / 4 |  |
-| [Day 25](#day-25-timed-excel-case-study-and-full-mock-interview) | 10. Case study & mock interview | 0 / 5 | 0 / 6 | 0 / 4 | Timed case + mock interview |
-| **Total** | 10 phases | **0 / 144** | **0 / 167** | **0 / 102** | |
+| [Day 25](#day-25-timed-excel-case-study-and-full-mock-interview) | 10. Case study & mock interview | 0 / 7 | 0 / 6 | 0 / 4 | Timed case + mock interview |
+| [Scenario prompts](#scenario-interview-prompts-choosing-the-right-tool) | 10. Case study & mock interview | – | – | 0 / 8 | Choosing the right tool |
+| **Total** | 10 phases | **0 / 153** | **0 / 167** | **0 / 113** | |
 
 Must-do, concept and interview question totals count the checkboxes in that day's Must-dos, Specific concepts & formulas, and 🎯 Interview questions sections. Source material lists and end-of-day checks are not counted.
 
@@ -88,7 +92,7 @@ The pathway follows the repo's own phases ([README.md](https://github.com/yash96
 | 5. Reliability: auditing, protection and what-if | 14, 20 | Formula auditing, named ranges, protection, Goal Seek, Solver, data tables, scenarios | Excel 103 advanced file (Formula Auditing, Worksheet Protection, Goal Seek, Solver, Data Table, Scenarios), Excel103 data table sheets | Finding planted errors, protecting formula sheets, documenting assumptions |
 | 6. Dynamic arrays and modern formulas | 15 | FILTER, UNIQUE, SORT, SORTBY, SEQUENCE, spill ranges | Excel365Functions, LEARNING_PATH Dynamic Report challenge | Dynamic drop-downs, spill-based reports |
 | 7. Power Query ETL pipelines | 16–19 | Import, clean, unpivot, append, folder combine, merge, refresh, parameters, staging, checks | Orders CSVs, SalesData-TEXT-IMPORT, monthly 2015 sales text files, CleaningUpData, NorthwindDB-IMPORT.zip, CustomersOrders-01.accdb | Parameters for paths, staging queries, data-quality check queries, refresh tests |
-| 8. Data Model and DAX | 21 | Relationships, star schema, measures, CALCULATE | CustomersOrders-01.accdb, NorthwindDB-IMPORT.zip, CustomerInfo/OrderInfo Tables; VBA and Python files as secondary awareness | Measures instead of repeated lookups, relationship checks |
+| 8. Data Model and DAX | 21 | Relationships, star schema, measures, CALCULATE | CustomersOrders-01.accdb, NorthwindDB-IMPORT.zip, CustomerInfo/OrderInfo Tables, FoodMart CSVs from dapz; VBA and Python files as secondary awareness | Measures instead of repeated lookups, relationship checks |
 | 9. Production dashboards, auditing, performance and governance | 22–24 | Layered architecture, LET/LAMBDA, capstone build, auditing, performance, version hygiene | Your outputs from earlier days, Orders CSVs, Transactions table | Raw / Staging / Calc / Output / Checks layers, reconciliation, volatile-function hygiene, protection, change logs |
 | 10. Capstone review and interview mastery | 25 | Timed case study, mock interview, gap review | Transactions table, monthly sales text files, README interview checklist | Explaining trade-offs and presenting findings |
 
@@ -709,7 +713,7 @@ Can you build a month key, compute an SLA status with blanks handled, and explai
 - [Excel102ExtraPractice-01.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel102ExtraPractice-01.xlsx): *ORDER DATA (PIVOTTABLE)* (table `PT_ORDER_DATA`: Order ID, Customer, Employee, Order Date, Shipped Date, Ship Via, Freight, Ship Country).
 - [COMPLETED-Excel102ExtraPractice-01.xlsx](https://github.com/yash9614/xlr__/blob/main/COMPLETED-Excel102ExtraPractice-01.xlsx): a PivotTable of Sum of Freight and Average of Freight by Ship Via.
 - [Excel102Exercises.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel102Exercises.xlsx): *Sales Data* (2013–2015 ice cream sales) and *Order Info*.
-- [ManagingAndSummarizingLargeExcelDatasets-01.pdf](https://github.com/yash9614/xlr__/blob/main/ManagingAndSummarizingLargeExcelDatasets-01.pdf): creating PivotTables, calculations, grouping and filtering.
+- Extra data (dapz, optional): [NYCCollisions.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/NYCCollisions.xlsx) (238,421 collisions) and [PivotTable+Case+Studies.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Data%20Analysis%20with%20Excel%20Pivot%20Tables/PivotTable%2BCase%2BStudies.xlsx); see [Additional practice datasets](practice_datasets.md).
 - Zip: `claide/Excel102ExtraPractice-01.xlsx`, `claide/Excel102Exercises.xlsx`.
 
 ### Day 11 · Specific concepts & formulas
@@ -730,6 +734,7 @@ Can you build a month key, compute an SLA status with blanks handled, and explai
 - [ ] Show Freight as % of Grand Total, then as a running total by month.
 - [ ] Build a PivotTable from *Sales Data* in [Excel102Exercises.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel102Exercises.xlsx): Sales by Year and Region, with Type as a column field.
 - [ ] Add rows to the source Table, refresh, and confirm the PivotTable includes them.
+- [ ] Extra (dapz): from [NYCCollisions.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/NYCCollisions.xlsx) (*Data*, 238,421 rows), build a PivotTable of collision counts by `Borough`, group `Date` by Years and Months, and show counts as % of column total. Note how blank boroughs appear.
 
 ### Day 11 · 🎯 Interview questions
 
@@ -789,6 +794,7 @@ Can you build a PivotTable from a Table, group dates, show percentages, and expl
 - [ ] Add a calculated field for average freight per order only if it is meaningful, and compare it with a proper Average summary to see the difference.
 - [ ] Create KPI cells that read from the PivotTable with `GETPIVOTDATA`, and check they still work after sorting the PivotTable.
 - [ ] Make a column chart from *Charting* in [Excel102Exercises.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel102Exercises.xlsx) and apply a chart template.
+- [ ] Extra (dapz): on [LAXFlights.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/LAXFlights.xlsx) (*Flights*, 4,985 rows), build a PivotTable of flights and average `Departure Delay` by `Airline`, add a PivotChart, and add slicers for `Airline` and `Cancelled`.
 
 ### Day 12 · 🎯 Interview questions
 
@@ -1124,6 +1130,7 @@ Can you trim, standardize, unpivot and add custom and conditional columns, and v
 - [Customers-01.xlsx](https://github.com/yash9614/xlr__/blob/main/Customers-01.xlsx) and [Excel102Exercises.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel102Exercises.xlsx) (*Customer Info*, *Order Info*) for merges.
 - [NorthwindDB-IMPORT.zip](https://github.com/yash9614/xlr__/blob/main/NorthwindDB-IMPORT.zip): contains `NorthwindDB-IMPORT.accdb` (Categories, Customers, Employees, Order Details, Orders, Products, Shippers, Suppliers).
 - [LEARNING_PATH.md](https://github.com/yash9614/xlr__/blob/main/LEARNING_PATH.md): Power Query Append Challenge and Refresh Test.
+- Extra data (dapz, optional): FoodMart transaction and lookup CSVs; see [Additional practice datasets](practice_datasets.md#1-foodmart-csv-files-star-schema).
 - Zip: `claide/Orders_2025-*.csv`, `claide/NorthwindDB-IMPORT.zip`.
 
 ### Day 18 · Specific concepts & formulas
@@ -1144,6 +1151,8 @@ Can you trim, standardize, unpivot and add custom and conditional columns, and v
 - [ ] Use a Left Anti join to list customers with no orders (or orders with no matching customer).
 - [ ] Do the Refresh Test: edit one source CSV (add a row, change a value), refresh the query and the PivotTable, and record the before/after totals.
 - [ ] Optional: unzip [NorthwindDB-IMPORT.zip](https://github.com/yash9614/xlr__/blob/main/NorthwindDB-IMPORT.zip) and import the Orders and Customers tables from the Access database.
+- [ ] Extra (dapz): put [FoodMart-Transactions-1997.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/FoodMart-Transactions-1997.csv) and [FoodMart-Transactions-1998.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/FoodMart-Transactions-1998.csv) in one folder and combine them with From Folder. Check the result has 86,837 + 182,883 = 269,720 rows and total `quantity` 833,489.
+- [ ] Extra (dapz): merge the combined transactions with [Product-Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/Product-Lookup.csv) on `product_id` (Left Outer), expand `product_retail_price`, add `Revenue = [quantity] * [product_retail_price]`, and check total revenue is 1,764,546.44. Use a Left Anti join to confirm no transactions have an unmatched `product_id`.
 
 ### Day 18 · 🎯 Interview questions
 
@@ -1303,6 +1312,7 @@ Can you use Goal Seek, build both kinds of data table, set up a Solver model wit
 - [README.md](https://github.com/yash9614/xlr__/blob/main/README.md): Phase 6, Power Pivot + basic DAX.
 - VBA (secondary): [ExcelMacrosAndVBA-PP.pptx](https://github.com/yash9614/xlr__/blob/main/ExcelMacrosAndVBA-PP.pptx), [COM-QuarterlyReport-01.xlsm](https://github.com/yash9614/xlr__/blob/main/COM-QuarterlyReport-01.xlsm), [COM-QuarterlyReportForm-01.xlsm](https://github.com/yash9614/xlr__/blob/main/COM-QuarterlyReportForm-01.xlsm), [AddSheetError-Solution-01.txt](https://github.com/yash9614/xlr__/blob/main/AddSheetError-Solution-01.txt).
 - Python (optional): [Excel-103-Python-01.xlsx](https://github.com/yash9614/xlr__/blob/main/Excel-103-Python-01.xlsx) (table `tblSales`).
+- Extension (dapz): [FoodMart CSV files](practice_datasets.md#1-foodmart-csv-files-star-schema) and the reference workbook [FoodMart-Data-Model-COMPLETE.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/FoodMart-Data-Model-COMPLETE.xlsx); see [Day 21 · FoodMart Power Pivot and DAX extension](#day-21--foodmart-power-pivot-and-dax-extension).
 - Zip: `claide/CustomersOrders-01.accdb`, `claide/NorthwindDB-IMPORT.zip`, `claide/COM-QuarterlyReport-01.xlsm`.
 
 ### Day 21 · Specific concepts & formulas
@@ -1353,6 +1363,93 @@ Can you use Goal Seek, build both kinds of data table, set up a Solver model wit
   <details><summary>Answer</summary>
 
   For automating workbook actions Power Query can't do: formatting, buttons, UserForms, exporting PDFs, or controlling workflow. For importing, cleaning and combining data, Power Query is usually simpler, refreshable and easier to audit.
+  </details>
+
+### Day 21 · FoodMart Power Pivot and DAX extension
+
+A light extension using the FoodMart star schema from dapz ([Additional practice datasets](practice_datasets.md#1-foodmart-csv-files-star-schema)). It reuses the same ideas as the Customers/Orders model above on a larger, multi-table model. It is not a Power BI course: the goal is a handful of correct measures.
+
+**The model**
+
+| Role | Table (Power Query query name) | Source file | Key columns used |
+| --- | --- | --- | --- |
+| Fact | `Transactions` (1997 and 1998 appended, 269,720 rows) | FoodMart-Transactions-1997.csv, FoodMart-Transactions-1998.csv | `transaction_date`, `product_id`, `customer_id`, `store_id`, `quantity` |
+| Dimension | `Product_Lookup` (1,560 rows) | Product-Lookup.csv | `product_id`, `product_brand`, `product_name`, `product_retail_price`, `product_cost` |
+| Dimension | `Customer_Lookup` (10,281 rows) | Customer-Lookup.csv | `customer_id`, `customer_country`, `member_card` |
+| Dimension | `Store_Lookup` (24 rows) | Store-Lookup.csv | `store_id`, `region_id`, `store_type`, `store_country` |
+| Dimension (via Store) | `Region_Lookup` (109 rows) | Region-Lookup.csv | `region_id`, `sales_district`, `sales_region` |
+| Dimension | `Calendar_Lookup` (730 rows, one `date` column) | Calendar-Lookup.csv | `date` |
+
+**Relationships** (one-to-many, filter flows from the dimension to the fact):
+
+- `Product_Lookup[product_id]` → `Transactions[product_id]`
+- `Customer_Lookup[customer_id]` → `Transactions[customer_id]`
+- `Store_Lookup[store_id]` → `Transactions[store_id]`
+- `Region_Lookup[region_id]` → `Store_Lookup[region_id]`
+- `Calendar_Lookup[date]` → `Transactions[transaction_date]`
+
+```mermaid
+flowchart LR
+    P["Product_Lookup<br/>product_id"] --> T["Transactions (fact)<br/>transaction_date, product_id,<br/>customer_id, store_id, quantity"]
+    C["Customer_Lookup<br/>customer_id"] --> T
+    S["Store_Lookup<br/>store_id, region_id"] --> T
+    R["Region_Lookup<br/>region_id"] --> S
+    D["Calendar_Lookup<br/>date"] --> T
+```
+
+The transactions have no price column, so revenue comes from the product lookup. Add calculated columns on `Transactions`:
+
+```
+Revenue = Transactions[quantity] * RELATED(Product_Lookup[product_retail_price])
+Cost = Transactions[quantity] * RELATED(Product_Lookup[product_cost])
+```
+
+**Measures** (create them on `Transactions`):
+
+| Measure | DAX | Expected total (no filters) |
+| --- | --- | --- |
+| Total Quantity | `Total Quantity := SUM(Transactions[quantity])` | 833,489 |
+| Transaction Lines | `Transaction Lines := COUNTROWS(Transactions)` | 269,720 |
+| Unique Customers | `Unique Customers := DISTINCTCOUNT(Transactions[customer_id])` | 8,842 |
+| Total Revenue | `Total Revenue := SUM(Transactions[Revenue])` | 1,764,546.44 |
+| Total Cost | `Total Cost := SUM(Transactions[Cost])` | 711,727.66 |
+| Profit | `Profit := [Total Revenue] - [Total Cost]` | 1,052,818.78 |
+| Profit Margin | `Profit Margin := DIVIDE([Profit], [Total Revenue])` | 59.7% |
+| Revenue per Customer | `Revenue per Customer := DIVIDE([Total Revenue], [Unique Customers])` | 199.56 |
+
+**CALCULATE with a filter:**
+
+```
+USA Revenue := CALCULATE([Total Revenue], Store_Lookup[store_country] = "USA")
+USA Revenue % := DIVIDE([USA Revenue], [Total Revenue])
+Revenue 1998 := CALCULATE([Total Revenue], Calendar_Lookup[Year] = 1998)
+```
+
+Expected: USA Revenue 1,177,956.44 (66.8% of total); Revenue 1998 1,199,308.31. `Calendar_Lookup[Year]` is a column you add yourself (see the must-dos). `Store_Lookup[store_country]` filters `Transactions` because filters flow from the store dimension to the fact table.
+
+Must-dos:
+
+- [ ] Load the FoodMart CSVs with Power Query (From Folder for the two transaction files, as on Day 18) to the Data Model as connection only, and rename the queries to the table names above.
+- [ ] Create the five relationships listed above and check them in Diagram View. Confirm the key columns on each lookup side have no duplicates.
+- [ ] Add the calculated columns `Revenue` and `Cost`, then create the measures `Total Quantity`, `Unique Customers`, `Total Revenue`, `Profit` and `Profit Margin`. Check the totals against the expected values.
+- [ ] Build a PivotTable from the Data Model with `Store_Lookup[store_country]` or `Region_Lookup[sales_region]` on Rows and `Total Revenue`, `Unique Customers` and `USA Revenue %` as values. Add `Calendar_Lookup[date]` grouped by year, or add `Year` and `Month Name` columns to `Calendar_Lookup` in Power Query first.
+
+Extra interview questions:
+
+- [ ] **In the FoodMart model, why use relationships and measures instead of merging everything into one flat table?**
+  <details><summary>Model answer</summary>
+
+  A flat table repeats product, customer and store attributes on all 269,720 transaction rows, which makes the file bigger and harder to maintain. Relationships keep each dimension once, let one dimension (such as `Calendar_Lookup`) filter the fact table, and let measures like `Total Revenue` or `Unique Customers` be written once and reused in any PivotTable layout. Merging is still useful in Power Query when you need a flat extract or a calculated column.
+  </details>
+- [ ] **Why is `DIVIDE` preferred over the `/` operator in a measure like profit margin?**
+  <details><summary>Model answer</summary>
+
+  `DIVIDE([Profit], [Total Revenue])` returns blank (or an optional alternate result) when the denominator is zero or blank, instead of a `#DIV/0!` error. In a PivotTable, some filter combinations can have no revenue, so `DIVIDE` keeps the report clean.
+  </details>
+- [ ] **How can `Region_Lookup[sales_region]` filter `Transactions` if the two tables are not directly related?**
+  <details><summary>Model answer</summary>
+
+  Through `Store_Lookup`: `Region_Lookup[region_id]` → `Store_Lookup[region_id]` and `Store_Lookup[store_id]` → `Transactions[store_id]`. Filters flow from the one side to the many side along the chain, so a region filter limits stores, which limits transactions. This chain is why the layout is called a snowflake.
   </details>
 
 ### Day 21 · End-of-day check
@@ -1569,6 +1666,8 @@ Can you audit a workbook systematically, name the volatile functions, and list t
 - [ ] **Mock interview (30–40 min):** answer all interview questions you marked as weak during Days 1–24 out loud, plus "walk me through your capstone".
 - [ ] Complete the README Quick Interview Prep Checklist and tick each item.
 - [ ] Review the progress table, list remaining gaps, and write a Week 2+ plan (for example deeper DAX, Power BI, or more case studies).
+- [ ] Answer the [scenario interview prompts](#scenario-interview-prompts-choosing-the-right-tool) out loud before revealing each model answer.
+- [ ] Sign off your capstone with the one-page [Production Workbook Checklist](production_workbook_checklist.md).
 
 ### Day 25 · 🎯 Interview questions
 
@@ -1598,9 +1697,58 @@ Can you audit a workbook systematically, name the volatile functions, and list t
 Can you complete a timed case from raw data to checked dashboard, and explain your choices clearly in a mock interview?
 
 ---
+## Scenario Interview Prompts: Choosing the Right Tool
+
+Short scenarios where the interviewer wants to hear **which tool** you would use (Power Query, dynamic arrays, PivotTables, or Power Pivot/DAX) and **why**. Answer out loud first, then open the model answer. These 8 prompts are counted in the progress table.
+
+- [ ] **1. Every month a new CSV of orders lands in a shared folder. You clean the same columns each time and rebuild a summary. Which tool, and how do you set it up?**
+  <details><summary>Model answer</summary>
+
+  **Power Query**, with **From Folder** and a folder-path parameter. The cleaning steps are recorded once and re-run on refresh, and next month's file is picked up automatically. Load to a Table or the Data Model and put a PivotTable on top for the summary. Dynamic arrays or manual formulas would need the ranges and cleaning redone or carefully extended each month. A PivotTable alone doesn't clean or combine files.
+  </details>
+- [ ] **2. A manager wants to slice revenue by region and month, change the layout by dragging fields, and see a chart, in a meeting, without writing formulas.**
+  <details><summary>Model answer</summary>
+
+  **PivotTable** with a PivotChart and slicers. It is built for interactive summaries and regrouping. A dynamic-array report with `GROUPBY`/`PIVOTBY` or `SUMIFS` can do it too, and wins when the layout must be fixed and formula-driven, or when the report must recalculate without a refresh. Power Query is only needed first if the data must be cleaned or combined.
+  </details>
+- [ ] **3. On a dashboard sheet, a drop-down picks a region, and a list of that region's top 10 customers should update instantly, spilling into cells next to the drop-down.**
+  <details><summary>Model answer</summary>
+
+  **Dynamic arrays**: for example `FILTER` to keep the region's rows, `SORT` to rank them, and `TAKE` (newer Microsoft 365) to keep 10. The result recalculates as soon as the drop-down changes, with no refresh step. A PivotTable can show a top 10 with a value filter but needs a refresh or slicer interaction and has its own layout. Power Query is for preparing the source Table behind it.
+  </details>
+- [ ] **4. You have 270,000 transaction rows plus separate product, customer and store tables. You need revenue by product brand and store country, and a count of distinct customers.**
+  <details><summary>Model answer</summary>
+
+  **Power Pivot / Data Model with DAX.** Load the tables with Power Query, relate them in a star schema, and write measures such as `Total Revenue` and `Unique Customers := DISTINCTCOUNT(Transactions[customer_id])`. Distinct Count in a PivotTable needs the Data Model. Flattening everything with merges and lookups would duplicate attributes across hundreds of thousands of rows. A plain PivotTable on one table can't use fields from unrelated tables.
+  </details>
+- [ ] **5. A colleague sends a workbook with months as columns (Jan, Feb, Mar, …) and wants totals by month and product.**
+  <details><summary>Model answer</summary>
+
+  **Power Query**: unpivot the month columns into `Month` and `Value` rows, then build a PivotTable on the tidy table. If the sheet is small, a one-off, and won't be refreshed, a formula approach is acceptable, but the unpivot step is what makes later analysis easy.
+  </details>
+- [ ] **6. You need a distinct, alphabetically sorted list of product categories to feed a data-validation drop-down, and it should grow when new categories appear.**
+  <details><summary>Model answer</summary>
+
+  **Dynamic arrays**: `=SORT(UNIQUE(tblProducts[Category]))`, used as the validation source with the spill reference (`#`). A PivotTable can list distinct categories but doesn't spill into a range that validation can point to as easily, and needs refreshing. If categories come from several files, combine them with Power Query first.
+  </details>
+- [ ] **7. Two yearly extracts use slightly different column names and one has extra spaces in customer IDs. You need one clean table for analysis.**
+  <details><summary>Model answer</summary>
+
+  **Power Query**: clean each query (Trim, rename columns so they match), then append. The steps are repeatable and visible in Applied Steps. Formulas like `TRIM` and `VSTACK` can work for small one-off cases, but the cleaning isn't recorded as a refreshable pipeline. PivotTables come after, to summarize the combined table.
+  </details>
+- [ ] **8. Finance asks for a one-page KPI sheet: revenue, profit margin and distinct customers by quarter, with year-over-year change, from a multi-table model.**
+  <details><summary>Model answer</summary>
+
+  **Power Pivot / DAX measures** in a PivotTable (or CUBE functions): margin with `DIVIDE`, distinct customers with `DISTINCTCOUNT`, and time comparisons using a date table. A normal PivotTable can show sums and averages by quarter but not distinct counts or reusable ratio measures across related tables. Dynamic arrays suit a fixed KPI layout fed by `SUMIFS`, but get awkward across several related tables.
+  </details>
+
+---
+
 ## Production Excel Standards & Must-Do Checklist
 
 Reference checklist. These boxes are not counted in the progress table.
+
+For a one-page sign-off version to tick at the end of the 25 days, use the [Production Workbook Checklist](production_workbook_checklist.md).
 
 ### Production workbook architecture
 

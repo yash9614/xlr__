@@ -10,9 +10,20 @@
 
 ## 25-Day Excel Tracker
 
-For a day-by-day plan built from the phases above, see the [Excel Tracker: 25-Day Plan](excel_tracker.md). It covers Day 1 to Day 25 with source files, specific concepts and formulas, hands-on must-dos, interview questions with answers, and a pathway to production-level Excel.
+For a day-by-day plan built from the phases above, see the [Excel Tracker: 25-Day Plan](excel_tracker.md). It covers Day 1 to Day 25 with source files, specific concepts and formulas, hands-on must-dos, interview questions with answers, and a pathway to production-level Excel. It also includes extra practice with larger datasets, a FoodMart Power Pivot/DAX extension, and scenario interview prompts.
 
 ---
+
+## More Practice and Checklists
+
+- [Additional Practice Datasets](practice_datasets.md): larger datasets from [yash9614/dapz](https://github.com/yash9614/dapz) (FoodMart star schema, NYCCollisions, LAXFlights, PivotTable case studies), linked rather than copied, and mapped to tracker days.
+- [Production Workbook Checklist](production_workbook_checklist.md): a one-page sign-off list to tick at the end of the 25 days.
+- [Scenario Interview Prompts](excel_tracker.md#scenario-interview-prompts-choosing-the-right-tool): 8 scenarios on choosing between Power Query, dynamic arrays, PivotTables and Power Pivot.
+- Day 21 of the tracker has a [FoodMart Power Pivot and DAX extension](excel_tracker.md#day-21--foodmart-power-pivot-and-dax-extension) with a star schema and basic measures.
+
+## Related Repos
+
+- [yash9614/dapz](https://github.com/yash9614/dapz): Maven course materials, including the Excel, Power Query/Power Pivot/DAX and PivotTable courses whose datasets are listed in [Additional Practice Datasets](practice_datasets.md).
 
 ## What to Skip / Deprioritize
 

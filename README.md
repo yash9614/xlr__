@@ -25,6 +25,7 @@ For a day-by-day plan built from the phases above, see the [Excel Tracker: 25-Da
 - [DAX Patterns](DAX-PATTERNS.md): CALCULATE filter context, percent of total, running totals, year to date and year-over-year measures.
 - [Excel Interview Q&A](EXCEL-INTERVIEW-QA.md): 16 practical questions with the answer directly below each question.
 - [Dashboard Build Checklist](DASHBOARD-BUILD-CHECKLIST.md): question, data, model, layout, interaction and review checks.
+- [Business Analytics Case Study Template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md): stakeholder brief, KPI tree, data dictionary, SQL and Power Query steps, dashboard wireframe, recommendations memo, and a worked orders example.
 - [Production Workbook Checklist](production_workbook_checklist.md): a one-page sign-off list to tick at the end of the 25 days.
 - [Scenario Interview Prompts](excel_tracker.md#scenario-interview-prompts-choosing-the-right-tool): 8 scenarios on choosing between Power Query, dynamic arrays, PivotTables and Power Pivot.
 - Day 21 of the tracker has a [FoodMart Power Pivot and DAX extension](excel_tracker.md#day-21--foodmart-power-pivot-and-dax-extension) with a star schema and basic measures.

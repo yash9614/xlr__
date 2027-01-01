@@ -161,21 +161,25 @@ When several people depend on it, manual refreshes cause errors, data volume bec
 
 ## Weekly checklist for the second practice pass
 
-Use this checklist alongside the 12-week plan. The links point to the new questions and files from the second pass. SQL Section 10 and pandas Part 4 are on pull request branches until those pull requests are merged, so open the linked branch if `main` does not show them yet.
+Use this checklist alongside the 12-week plan. The links point to the new questions and files from the second pass. SQL Section 10 and pandas Part 4 are on `main`, and the links below point there.
 
 | Week | Checklist | Links |
 | --- | --- | --- |
-| 2 | [ ] Solve the query-performance questions and explain one `EXPLAIN` plan. | [S35](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s35), [S36](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s36), [S37](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s37) |
+| 2 | [ ] Solve the query-performance questions and explain one `EXPLAIN` plan. | [S35](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s35), [S36](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s36), [S37](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s37) |
 | 3 | [ ] Rebuild one Power Query recipe and reconcile its row count. | [Power Query recipe book](POWER-QUERY-RECIPES.md), [Day 18](excel_tracker.md#day-18-power-query-append-merge-folder-imports-and-refresh) |
 | 3 | [ ] Write three dynamic-array formulas and one named LAMBDA. | [Dynamic array and LAMBDA cookbook](DYNAMIC-ARRAY-LAMBDA-COOKBOOK.md) |
 | 4 | [ ] Add YTD, running total and YoY measures, then review the dashboard checklist. | [DAX patterns](DAX-PATTERNS.md), [dashboard build checklist](DASHBOARD-BUILD-CHECKLIST.md) |
-| 5 | [ ] Build a cohort table, a funnel and a session summary in pandas. | [P23](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p23), [P25](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p25), [P26](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p26) |
-| 5 | [ ] Export a formatted pivot report and validate the cleaned table with assertions. | [P31](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p31), [P29](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p29) |
-| 6 | [ ] Practise large-file handling and compare pandas chunks with pyarrow and polars. | [P32](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p32), [P38](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p38) |
-| 8 | [ ] Calculate MRR, an MRR bridge, churn, DAU/MAU stickiness and a point-in-time segment join. | [S25](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s25), [S26](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s26), [S27](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s27), [S31](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s31), [S33](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s33) |
-| 8 | [ ] Compare linear and position-based attribution with first-touch and last-touch attribution. | [S23](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s23), [S24](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s24), [S11](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s11) |
-| 9 | [ ] Produce an A/B readout in SQL, then test the lift and assignment balance in pandas. | [S30](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s30), [S40](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s40), [P27](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p27), [P28](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p28) |
+| 5 | [ ] Build a cohort table, a funnel and a session summary in pandas. | [P23](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p23), [P25](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p25), [P26](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p26) |
+| 5 | [ ] Export a formatted pivot report and validate the cleaned table with assertions. | [P31](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p31), [P29](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p29) |
+| 6 | [ ] Practise large-file handling and compare pandas chunks with pyarrow and polars. | [P32](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p32), [P38](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p38) |
+| 8 | [ ] Calculate MRR, an MRR bridge, churn, DAU/MAU stickiness and a point-in-time segment join. | [S25](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s25), [S26](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s26), [S27](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s27), [S31](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s31), [S33](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s33) |
+| 8 | [ ] Compare linear and position-based attribution with first-touch and last-touch attribution. | [S23](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s23), [S24](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s24), [S11](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s11) |
+| 9 | [ ] Produce an A/B readout in SQL, then test the lift and assignment balance in pandas. | [S30](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s30), [S40](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s40), [P27](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p27), [P28](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p28) |
 | 12 | [ ] Answer the Excel interview questions aloud before reading the answers. | [Excel interview Q&A](EXCEL-INTERVIEW-QA.md) |
+
+## Business analytics case study template
+
+Use the [business analytics case study template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md) before starting a portfolio brief. It covers the stakeholder brief, KPI tree, data dictionary, SQL and Power Query steps, dashboard wireframe and recommendations memo, and includes a worked mini-example from the monthly orders files.
 
 ## Portfolio project briefs
 
@@ -183,24 +187,40 @@ These briefs turn the portfolio projects above into specifications you can follo
 
 ### Brief 1. Subscription revenue and churn
 
+- **Template:** [business analytics case study template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md).
+
 - **Dataset source:** the Foodie-Fi schema from [Danny Ma's 8 Week SQL Challenge](https://8weeksqlchallenge.com/case-study-3/), or a synthetic subscription table with the same grain. Compare with the [Foodie Fi solutions](https://github.com/faizanxmulla/sql-portfolio/tree/main/case-studies%20-%208%20week%20SQL%20challenge/%233%20-%20Foodie%20Fi) after your own attempt.
 - **Business question:** how did monthly recurring revenue change, and how much of the change came from new, reactivated, expanded, contracted and churned customers?
 - **Deliverables:** SQL models for month-end MRR and the MRR bridge, a pandas cohort retention table, and a one-page dashboard with a written recommendation.
 - **What to measure:** ending MRR, logo churn, revenue churn, reactivation, and cohort retention at months 1 and 2. Reconcile the bridge so its movements equal the change in MRR.
-- **Practice first:** [S25](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s25), [S26](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s26), [S27](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s27), [P23](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p23).
+- **Practice first:** [S25](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s25), [S26](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s26), [S27](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s27), [P23](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p23).
 
 ### Brief 2. Retail inventory and revenue diagnosis
+
+- **Template:** [business analytics case study template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md).
 
 - **Dataset source:** the monthly orders files in this repo, such as [Orders_2025-10.csv](Orders_2025-10.csv), plus a synthetic stock-movement table. For a larger retail example, see [Additional practice datasets](practice_datasets.md).
 - **Business question:** which products are at risk of stocking out or need reordering, and which customer groups explain the change in revenue?
 - **Deliverables:** a refreshable Power Query pipeline, inventory and revenue-bridge queries, and a dashboard that follows the [dashboard build checklist](DASHBOARD-BUILD-CHECKLIST.md).
 - **What to measure:** stock on hand, reorder flags, stockout events, revenue change split into new, retained and churned customers, and reconciliation of order counts.
-- **Practice first:** [S28](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s28), [S29](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s29), [S32](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s32), [Power Query recipe book](POWER-QUERY-RECIPES.md).
+- **Practice first:** [S28](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s28), [S29](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s29), [S32](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s32), [Power Query recipe book](POWER-QUERY-RECIPES.md).
 
 ### Brief 3. Experiment readout for a product change
+
+- **Template:** [business analytics case study template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md).
 
 - **Dataset source:** a clearly labelled simulated experiment, or a public A/B test dataset whose license allows reuse. The [A/B testing notebook](https://github.com/faizanxmulla/data-science-portfolio/blob/main/AB%20-%20Testing/AB%20-%20test.ipynb) is a comparison, not a dataset to copy.
 - **Business question:** did the treatment improve conversion enough to ship, and was assignment balanced?
 - **Deliverables:** an experiment plan written before the readout, a SQL readout, a pandas analysis with a confidence interval, and a ship / don't-ship recommendation.
 - **What to measure:** conversion rate by variant, absolute lift, confidence interval, p-value, sample ratio by variant and device, and at least one guardrail metric.
-- **Practice first:** [S30](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql/question_tracker.md#sql-s30), [P27](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p27), [P28](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p28), [P40](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-pandas-pass2/pandas_tracker#pandas-p40).
+- **Practice first:** [S30](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#sql-s30), [P27](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p27), [P28](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p28), [P40](https://github.com/yash9614/makan_m/blob/main/pandas_tracker#pandas-p40).
+
+## Third practice pass
+
+Section 11 and the ML practice set are on pull request branches until those pull requests are merged, so these two links point at the branches.
+
+| Area | Where to practise |
+| --- | --- |
+| Interview SQL patterns | [Section 11 of the SQL tracker](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql-pass3/question_tracker.md#11-interview-sql-patterns-from-practice-platforms): S41-S52, including pivots, percent rank, string aggregation, the NOT IN null trap, RANGE frames, frequency medians and recursive hierarchies. |
+| Classical ML practice | [Industry ML practice set](https://github.com/yash9614/ml-core-notes/blob/add-industry-ml-practice/industry_ml_practice.md): M1-M18, from-scratch algorithms checked against scikit-learn, plus pipelines, leakage, thresholds and model evaluation. |
+| Case study structure | [Business analytics case study template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md), linked from the portfolio briefs above. |

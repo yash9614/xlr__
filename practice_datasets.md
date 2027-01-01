@@ -236,6 +236,56 @@ Tasks:
 
 ---
 
+## Analyst case and dashboard briefs
+
+These briefs turn three faizanxmulla projects into practice you can do in Excel, Power Query and Power BI. The briefs are written for this repo. The source repositories are linked for comparison after your own attempt, and nothing from them is copied. Fischer Morrow and the hospital project are GPL-3.0, so use them as references only. Files stay linked, not committed.
+
+| # | Brief | Source | Level | What it practises |
+| --- | --- | --- | --- | --- |
+| 7 | Retail analyst case: checks, cleaning, business questions, dashboard | [Fischer Morrow Market Analytics](https://github.com/faizanxmulla/Fischer-Morrow-Market-Analytics) (GPL-3.0) | Medium | Data-quality checks, KPI definitions, year-over-year comparison, executive summary |
+| 8 | Power BI dashboard practice | [power-bi-portfolio](https://github.com/faizanxmulla/power-bi-portfolio) (MIT): Flavor Fusion and Student Survey | Easy–Medium | Star schema, measures, page layout, slicers |
+| 9 | Hospital KPI design | [Massachusetts General Hospital KPI Analysis](https://github.com/faizanxmulla/Massachusetts-General-Hospital-Tailored-KPI-Analysis) (GPL-3.0) | Medium | KPI definitions, denominators, readmission logic, caveats |
+
+### 7. Retail analyst case
+
+The source project analyses an electronics retailer with four tables: orders, customers, geo_lookup and order_status. The README says the tables hold 108,127 records in total. The data files are not in that repository, so use the monthly orders files in this repo, or the FoodMart files in [Additional Practice Datasets](#1-foodmart-csv-files-star-schema), and follow the same sequence.
+
+1. **Checks before analysis.** Count rows, missing values, duplicate order IDs, orders whose customer or status key does not match a lookup table, and the date range. Write each result down.
+2. **Cleaning log.** List every standardisation you apply, such as inconsistent product names or currency codes, and the number of rows affected.
+3. **KPI definitions.** Define revenue, order volume and average order value, including whether cancelled or zero-price orders count. The source README notes 115 orders with a price of 0 and 97 orders with missing or nonsensical country codes, and says both were retained.
+4. **Business questions.** Answer a short set: monthly revenue and orders with year-over-year change, revenue by product and category, member versus non-member revenue, and revenue by region.
+5. **Dashboard and write-up.** Build a one-page dashboard, then write an executive summary as answer, evidence, action and caveat.
+
+Done when the checks are recorded, the KPI definitions are written before the charts, and the summary can be read without opening the workbook.
+
+Review point: the source README lists "Within each region, what is the most popular product?" twice, as questions 4 and 11, and its quality-check link is empty. When you review a portfolio project, check that the question list and links are complete.
+
+### 8. Power BI dashboard practice
+
+Use the survey files already listed above: [Different_food_choices.csv](https://github.com/faizanxmulla/power-bi-portfolio/blob/main/DVD%20-%20Flavor%20Fusion/dataset/Different_food_choices.csv) for Flavor Fusion and [Student Survey.xls](https://github.com/faizanxmulla/power-bi-portfolio/blob/main/Mini-Projects/Student%20Survey/Student%20Survey.xls) for the store purchase survey.
+
+1. Load one file in Power BI Desktop and set data types. For the food-choice survey, decide column by column how to treat the 149 missing values instead of filling every numeric column with its mode.
+2. Create measures for response count, average spend or score, and share of responses, rather than relying only on implicit sums.
+3. Build two pages: an overview with KPI cards and slicers, and a detail page. Add navigation between them.
+4. Check that slicers filter the measures you expect, and that totals match a PivotTable built from the same cleaned data.
+5. Write three findings, each with the filter context it depends on.
+
+Done when measures, not calculated columns, drive the cards, the page totals reconcile, and each finding names its filters.
+
+### 9. Hospital KPI design
+
+Data: [hospital data folder](https://github.com/faizanxmulla/Massachusetts-General-Hospital-Tailored-KPI-Analysis/tree/main/data). The encounters file has 27,891 rows and 974 patients. Encounter classes are ambulatory 12,537, outpatient 6,300, urgent care 3,666, emergency 2,322, wellness 1,931 and inpatient 1,135. The data is synthetic.
+
+1. Write a KPI definition sheet before calculating anything: admissions, 30-day readmissions, length of stay, cost per encounter and insurance coverage. For each, state the numerator, denominator, time window and exclusions.
+2. Decide whether length of stay is measured for inpatient encounters only or for all encounters, and label the result with that choice. The source README gives both an average per visit and an average for admitted patients, and its caveats say length of stay includes only inpatient admissions.
+3. Define a readmission as a later inpatient encounter for the same patient within 30 days of discharge, and state whether the reason for the visit must match.
+4. Report the KPIs by payer and encounter class, and show encounters that cannot be classified.
+5. Write stakeholder questions and caveats, including that the data is synthetic.
+
+Done when every KPI on the dashboard has a definition with a denominator, and a second person could reproduce the numbers from the definition sheet.
+
+---
+
 ## Not recommended for this Excel track
 
 - **MavenMarket CSVs** (`powe_Bi/mavenmarketcsvfiles`): duplicates of the FoodMart files.

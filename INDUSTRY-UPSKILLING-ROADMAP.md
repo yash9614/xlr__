@@ -37,6 +37,28 @@ The external references below come mainly from [faizanxmulla's public repositori
 
 **Deprioritize:** collecting certificates without projects, learning several BI tools at once, memorising obscure SQL tricks, and starting deep learning before your SQL and experimentation skills are solid.
 
+## Order of work
+
+Do the P0 rows in this order. Each step assumes the previous one.
+
+1. SQL joins, aggregation and null handling, then windows, deduplication and dates. Use the Easy and Medium questions in the [SQL tracker](https://github.com/yash9614/makan_m/blob/main/question_tracker.md), and leave the questions under each section's "Stretch (optional, hard)" heading until the core path is done.
+2. Excel and Power Query: a refreshable monthly report with reconciliation checks.
+3. pandas: cleaning, validated merges and time series, then reconcile one SQL result in pandas.
+4. One BI tool: a star schema, measures and a one-page dashboard.
+5. Git and a written summary for every project.
+
+Start P1 only after two portfolio projects are published. Start P2 only if the target role asks for modelling or larger-scale data.
+
+## What interviewers probe
+
+| Role | They usually probe | Evidence to prepare |
+| --- | --- | --- |
+| Data analyst | SQL with joins that change row counts, windows, nulls and dates; one Excel or pandas cleaning task; explaining a metric drop; defining a KPI | A timed Medium SQL solution explained aloud, and one dashboard with written KPI definitions |
+| Analytics engineer | Grain of each model, staging to marts, tests for uniqueness, nulls and relationships, slowly changing dimensions, incremental loads, warehouse cost | Portfolio project 2, with model lineage and a test that fails on bad input |
+| Both | Reconciliation: why two reports disagree, and how you found the difference | A short note showing row counts and totals tied back to the source |
+
+Practice for these rounds: [Section 9 case studies](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#9-case-studies-danny-mas-8-week-sql-challenge), the analyst case and KPI briefs in [practice datasets](practice_datasets.md#analyst-case-and-dashboard-briefs), and the interview table above.
+
 ## Tools: what to practise in each
 
 | Tool | Practice | Local and external material |
@@ -217,10 +239,10 @@ These briefs turn the portfolio projects above into specifications you can follo
 
 ## Third practice pass
 
-Section 11 and the ML practice set are on pull request branches until those pull requests are merged, so these two links point at the branches.
+Section 11 and the ML practice set are merged, so these links point at `main`.
 
 | Area | Where to practise |
 | --- | --- |
-| Interview SQL patterns | [Section 11 of the SQL tracker](https://github.com/yash9614/makan_m/blob/add-faizanxmulla-sql-pass3/question_tracker.md#11-interview-sql-patterns-from-practice-platforms): S41-S52, including pivots, percent rank, string aggregation, the NOT IN null trap, RANGE frames, frequency medians and recursive hierarchies. |
-| Classical ML practice | [Industry ML practice set](https://github.com/yash9614/ml-core-notes/blob/add-industry-ml-practice/industry_ml_practice.md): M1-M18, from-scratch algorithms checked against scikit-learn, plus pipelines, leakage, thresholds and model evaluation. |
+| Interview SQL patterns | [Section 11 of the SQL tracker](https://github.com/yash9614/makan_m/blob/main/question_tracker.md#11-interview-sql-patterns-from-practice-platforms): S41-S52, including pivots, percent rank, string aggregation, the NOT IN null trap, RANGE frames, frequency medians and recursive hierarchies. |
+| Classical ML practice | [Industry ML practice set](https://github.com/yash9614/ml-core-notes/blob/main/industry_ml_practice.md): M1-M18, from-scratch algorithms checked against scikit-learn, plus pipelines, leakage, thresholds and model evaluation. |
 | Case study structure | [Business analytics case study template](BUSINESS-ANALYTICS-CASE-STUDY-TEMPLATE.md), linked from the portfolio briefs above. |

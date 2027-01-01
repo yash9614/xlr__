@@ -65,6 +65,7 @@
 
 - Build the [business analytics case studies](BUSINESS-ANALYTICS-CASE-STUDIES.md) to combine Power Query, dynamic arrays and DAX in one report.
 - Follow the [industry upskilling roadmap](INDUSTRY-UPSKILLING-ROADMAP.md) for SQL, pandas, BI, warehouses, dbt and interview preparation.
+- Use the [Power Query recipe book](POWER-QUERY-RECIPES.md), [dynamic array and LAMBDA cookbook](DYNAMIC-ARRAY-LAMBDA-COOKBOOK.md) and [DAX patterns](DAX-PATTERNS.md) for reference while building reports.
 
 ## Notes
 - Always work with Excel Tables when possible.

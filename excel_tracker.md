@@ -1833,3 +1833,4 @@ More shortcuts: [CommonExcelWindowsShortcuts-01.pdf](https://github.com/yash9614
 
 - [Business Analytics Case Studies in Excel and Power BI](BUSINESS-ANALYTICS-CASE-STUDIES.md): apply Days 11–23 to retail and healthcare analysis.
 - [Industry Upskilling Roadmap](INDUSTRY-UPSKILLING-ROADMAP.md): continue from Excel into SQL, pandas, BI and analytics engineering.
+- [Power Query Recipe Book](POWER-QUERY-RECIPES.md), [Dynamic Array and LAMBDA Cookbook](DYNAMIC-ARRAY-LAMBDA-COOKBOOK.md), [DAX Patterns](DAX-PATTERNS.md), [Excel Interview Q&A](EXCEL-INTERVIEW-QA.md) and [Dashboard Build Checklist](DASHBOARD-BUILD-CHECKLIST.md): deeper practice after the 25 days.

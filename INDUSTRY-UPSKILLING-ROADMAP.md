@@ -125,6 +125,19 @@ Three finished projects are better than many unfinished notebooks. Build your ow
 5. Findings, recommendation and limitations.
 6. Data-quality checks performed.
 
+### Portfolio review checklist
+
+Use this before publishing a project, or when judging someone else's portfolio. A polished README is not evidence that the analysis runs.
+
+- [ ] **Code is present.** Open every notebook and script the README mentions. An empty notebook, or a notebook with no outputs and no saved results, means the claims cannot be checked.
+- [ ] **Rerun one result.** Run the project from a clean environment and reproduce one headline number, such as a metric, a total or a chart value. Record the command and the value you got.
+- [ ] **Metrics name their split.** Check whether a reported accuracy is from training, validation or test data. Training accuracy is usually higher and does not show how the model performs on new data.
+- [ ] **Look for leakage.** Ask whether any feature is created from the target or recorded after the outcome, and whether preprocessing was fitted before the split. A single feature with a very high score is a warning sign.
+- [ ] **Scan for secrets.** Search notebooks and scripts for API keys, tokens and passwords, including saved notebook outputs. If a real credential was committed, rotate it; deleting it from the latest version does not remove it from history.
+- [ ] **Claims match the data.** Check that row counts, date ranges and business-impact numbers in the README can be traced to a query or a cell.
+
+**Definition of Done:** each box is ticked with a short note, and at least one headline result has been rerun and matches, or the difference is explained.
+
 ## Communicating with stakeholders
 
 Use this intake checklist when someone asks for analysis:

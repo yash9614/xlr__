@@ -61,6 +61,11 @@
 4. **Refresh Test**
    - After building the Power Query, edit one source CSV and refresh the query + Pivot
 
+## After the Core Phases
+
+- Build the [business analytics case studies](BUSINESS-ANALYTICS-CASE-STUDIES.md) to combine Power Query, dynamic arrays and DAX in one report.
+- Follow the [industry upskilling roadmap](INDUSTRY-UPSKILLING-ROADMAP.md) for SQL, pandas, BI, warehouses, dbt and interview preparation.
+
 ## Notes
 - Always work with Excel Tables when possible.
 - Prefer Power Query for any repeated cleaning.

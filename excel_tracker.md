@@ -1828,3 +1828,8 @@ More shortcuts: [CommonExcelWindowsShortcuts-01.pdf](https://github.com/yash9614
 | DAX total | `Total Revenue := SUM(Orders[OrderTotal])` |
 | DAX distinct count | `Unique Customers := DISTINCTCOUNT(Orders[CustomerID])` |
 | DAX filtered measure | `West Revenue := CALCULATE([Total Revenue], Orders[Region] = "West")` |
+
+## Next Steps: Business Case Studies and Career Roadmap
+
+- [Business Analytics Case Studies in Excel and Power BI](BUSINESS-ANALYTICS-CASE-STUDIES.md): apply Days 11–23 to retail and healthcare analysis.
+- [Industry Upskilling Roadmap](INDUSTRY-UPSKILLING-ROADMAP.md): continue from Excel into SQL, pandas, BI and analytics engineering.

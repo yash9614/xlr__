@@ -16,12 +16,17 @@ For a day-by-day plan built from the phases above, see the [Excel Tracker: 25-Da
 
 ## More Practice and Checklists
 
+- [Industry Upskilling Roadmap](INDUSTRY-UPSKILLING-ROADMAP.md): priorities, must-dos, a 12-week plan, portfolio projects and interview preparation for moving from data analysis into analytics engineering and data science.
+- [Business Analytics Case Studies in Excel and Power BI](BUSINESS-ANALYTICS-CASE-STUDIES.md): a retail orders investigation and a healthcare KPI exercise covering Power Query, dynamic arrays, DAX, dashboard design and stakeholder write-ups.
+
 - [Additional Practice Datasets](practice_datasets.md): larger datasets from [yash9614/dapz](https://github.com/yash9614/dapz) (FoodMart star schema, NYCCollisions, LAXFlights, PivotTable case studies), linked rather than copied, and mapped to tracker days.
 - [Production Workbook Checklist](production_workbook_checklist.md): a one-page sign-off list to tick at the end of the 25 days.
 - [Scenario Interview Prompts](excel_tracker.md#scenario-interview-prompts-choosing-the-right-tool): 8 scenarios on choosing between Power Query, dynamic arrays, PivotTables and Power Pivot.
 - Day 21 of the tracker has a [FoodMart Power Pivot and DAX extension](excel_tracker.md#day-21--foodmart-power-pivot-and-dax-extension) with a star schema and basic measures.
 
 ## Related Repos
+
+- [yash9614/makan_m SQL tracker](https://github.com/yash9614/makan_m/blob/main/question_tracker.md) and [pandas tracker](https://github.com/yash9614/makan_m/blob/main/pandas_tracker): practice questions with solved industry patterns.
 
 - [yash9614/dapz](https://github.com/yash9614/dapz): Maven course materials, including the Excel, Power Query/Power Pivot/DAX and PivotTable courses whose datasets are listed in [Additional Practice Datasets](practice_datasets.md).
 

@@ -143,6 +143,99 @@ From the Maven *Data Science in Python – Data Prep & EDA* course. The files ar
 
 ---
 
+## Recommended practice projects from faizanxmulla
+
+The [business analytics case studies](BUSINESS-ANALYTICS-CASE-STUDIES.md) and the [industry upskilling roadmap](INDUSTRY-UPSKILLING-ROADMAP.md) already use ideas from [faizanxmulla's repositories](https://github.com/faizanxmulla?tab=repositories). This section adds the datasets behind those projects as practice material, with tasks written for this repo. The files are linked, not copied. Download them into a local practice folder and work on copies.
+
+His `excel-portfolio` and `tableau-portfolio` repositories contain only a license and a title, so there is no Excel or Tableau workbook of his to practise on. The useful material is the Power BI projects and the small datasets in his SQL portfolio.
+
+| # | Practice project | Data | Size | Best for | License of the source repo |
+| --- | --- | --- | --- | --- | --- |
+| 1 | Food delivery orders across several tables | [Zomato Analytics data folder](https://github.com/faizanxmulla/Zomato-Analytics/tree/main/data) | orders 150,281 rows; restaurants 148,540; users 100,000; food 371,560 | Power Query merges, missing keys, multi-table model, large PivotTables | GPL-2.0 |
+| 2 | Supermarket invoice review | [WalmartSalesData.csv](https://github.com/faizanxmulla/sql-portfolio/blob/main/projects/walmart-sales-analysis/dataset/WalmartSalesData.csv) | 1,000 × 17 | Reconciliation checks, monthly trend, branch by product line | MIT |
+| 3 | Restaurant ratings with a cuisine lookup | [restaurant ratings datasets](https://github.com/faizanxmulla/sql-portfolio/tree/main/projects/restaurant-ratings-analysis/datasets) | ratings 1,161; cuisines 112; restaurants 130 | Merge cardinality, unmatched lookups | MIT |
+| 4 | Survey cleaning before a dashboard | [Different_food_choices.csv](https://github.com/faizanxmulla/power-bi-portfolio/blob/main/DVD%20-%20Flavor%20Fusion/dataset/Different_food_choices.csv) | 125 × 61 | Wide survey data, missing values, coded answers | MIT |
+| 5 | Store purchase survey | [Student Survey.xls](https://github.com/faizanxmulla/power-bi-portfolio/blob/main/Mini-Projects/Student%20Survey/Student%20Survey.xls) | 754 × 16 | Category spend, KPI cards, filters | MIT |
+| 6 | Hospital KPI definitions | [hospital data folder](https://github.com/faizanxmulla/Massachusetts-General-Hospital-Tailored-KPI-Analysis/tree/main/data) | encounters about 7.6 MB; procedures about 8.7 MB | KPI definitions, calendar table, payer mix | GPL-3.0 |
+
+### 1. Food delivery orders across several tables
+
+Files: [orders.xlsx](https://github.com/faizanxmulla/Zomato-Analytics/blob/main/data/orders.xlsx), [restaurant.xlsx](https://github.com/faizanxmulla/Zomato-Analytics/blob/main/data/restaurant.xlsx), [users.xlsx](https://github.com/faizanxmulla/Zomato-Analytics/blob/main/data/users.xlsx), [food.xlsx](https://github.com/faizanxmulla/Zomato-Analytics/blob/main/data/food.xlsx), [orders_type.xlsx](https://github.com/faizanxmulla/Zomato-Analytics/blob/main/data/orders_type.xlsx) and [menu.xlsx](https://github.com/faizanxmulla/Zomato-Analytics/blob/main/data/menu.xlsx). The repository README is only a title, so the notes below come from reading the files. The files are large (menu.xlsx is about 38 MB), so use Power Query rather than loading everything onto worksheets.
+
+What is in the files, checked on 2 Jan 2027:
+
+- `orders`: 150,281 rows, 4 Oct 2017 to 26 Jun 2020, all in INR. `r_id` is blank on 1,617 rows, 1,609 orders have `sales_amount` of 0, and 2 orders have a negative `sales_amount`. `OrderId` is unique.
+- `restaurant`: 148,540 rows, all in India. `rating` is the text `--` on 87,013 rows, and many `cuisine` values list several cuisines separated by commas.
+- Every non-blank `user_id` in orders matches `users`. 1,618 orders have an `r_id` that is blank or not in `restaurant`.
+
+Tasks:
+
+1. Load `orders`, `users` and `restaurant` with Power Query. Set types explicitly, and turn `--` ratings into nulls instead of leaving text in a numeric column.
+2. Merge orders to restaurants and to users as left joins. Record the row count before and after each merge, and confirm it stays at 150,281.
+3. Build a Checks sheet: orders with no restaurant, zero and negative amounts, and restaurants with no rating. Decide and write down whether zero-amount orders count as orders.
+4. Load the tables to the Data Model and add a calendar table. Report sales amount and order count by year, city and cuisine, keeping unmatched orders visible as "Unknown restaurant".
+5. Write five sentences: what changed over the period, which cities or cuisines drive it, and what the missing restaurant keys could mean.
+
+Done when the merged order count equals the source count, the checks sheet explains every excluded or flagged row, and the dashboard totals match a PivotTable built from the same cleaned orders.
+
+### 2. Supermarket invoice review
+
+The project README describes a different dataset (the Kaggle Walmart store-sales competition). The CSV itself is supermarket invoices from three branches between 1 Jan and 30 Mar 2019, with no missing values and unique invoice IDs.
+
+Tasks:
+
+1. Import the CSV and check that `Total` equals unit price × quantity × 1.05 on every row.
+2. Build a monthly summary of invoices and revenue, with the change from the previous month. The revenue figures to match are January 116,291.87, February 97,219.37 and March 109,455.51, and the file total is 322,966.75.
+3. Make a product line by branch matrix of revenue, then check that its grand total equals the file total.
+4. Compare member and normal customers on average rating and revenue per invoice, by branch.
+
+Done when all three totals reconcile and you can explain the February dip without claiming a seasonal pattern from three months.
+
+### 3. Restaurant ratings with a cuisine lookup
+
+Tasks:
+
+1. Load `ratings`, `restaurant_cuisines` and `restaurants` into Power Query.
+2. Merge ratings with cuisines and compare row counts. The ratings table has 1,161 rows; a left merge with cuisines gives 1,331, because some restaurants have more than one cuisine.
+3. Count restaurants with no cuisine: 35 of 130.
+4. Produce average overall rating by cuisine only after deciding how to treat restaurants with several cuisines, and state that choice.
+
+Done when you can explain why the row count grew and show a version of the table that keeps one row per rating.
+
+### 4. Survey cleaning before a dashboard
+
+The Flavor Fusion dataset has 125 responses and 61 columns, with 149 missing values. Some questions are stored both as free text and as coded columns, and one coded column name is repeated with a `.1` suffix.
+
+Tasks:
+
+1. Profile missing values by column and decide which columns are usable.
+2. Check the repeated coded column against the original before dropping either.
+3. Summarise responses by gender, diet and exercise habits, keeping missing answers visible.
+4. Compare your cleaned table with the cleaning choices in the project's notebook, which fills missing numeric values with the mode. Say whether that is reasonable for each column.
+
+### 5. Store purchase survey
+
+Despite the file name, the sheet records store purchases: 754 rows and 16 columns, including store location, store setting, age, product category amounts, items purchased and total amount, with no missing values.
+
+Tasks:
+
+1. Check that the category amounts add up to `Total Amount of Purchases` and that the category item counts add up to `Number of Items Purchased`.
+2. Summarise spend by store setting and location with a PivotTable.
+3. Build a one-page view with KPI cards for total spend, purchases and average basket value, plus slicers for store setting and location.
+
+### 6. Hospital KPI definitions
+
+Use this together with [case study 2](BUSINESS-ANALYTICS-CASE-STUDIES.md#case-study-2-a-healthcare-kpi-definition-and-readmission-report). The data is synthetic.
+
+Tasks:
+
+1. Write definitions for admissions, readmissions, length of stay and cost per encounter before calculating them.
+2. Build encounter, patient and payer tables with a calendar table.
+3. Report the KPIs by payer and encounter type, and list any encounter that cannot be classified.
+4. Write the caveats: synthetic data, and definitions that would need agreement from stakeholders.
+
+---
+
 ## Not recommended for this Excel track
 
 - **MavenMarket CSVs** (`powe_Bi/mavenmarketcsvfiles`): duplicates of the FoodMart files.

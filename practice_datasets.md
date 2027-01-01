@@ -1,0 +1,152 @@
+# Additional Practice Datasets (from yash9614/dapz)
+
+The practice files in this repo are good for learning each skill, but most are small. This page points to larger, more realistic files in [yash9614/dapz](https://github.com/yash9614/dapz), a collection of Maven Analytics course materials, so you can practise Power Query append/merge, PivotTables on real volume, and a multi-table Data Model.
+
+**How to use these files**
+
+- The files are **linked, not copied**, so this repo stays small. Open a link, click **Download raw file**, and save it into a local `practice/dapz/` folder. Keep the downloaded originals unchanged and work on copies.
+- Row counts are data rows (excluding the header row). Sizes are the file sizes on GitHub.
+- Column names below were read from the actual files. Use them exactly, including spaces and capitals.
+- These extras are optional. They are mapped to tracker days, but their checkboxes are not counted in the tracker's progress table.
+
+Related pages: [Excel Tracker](excel_tracker.md) · [Production Workbook Checklist](production_workbook_checklist.md) · [README](README.md)
+
+---
+
+## Ranked overview
+
+| Rank | Dataset | Size | Rows × columns | Best for | Tracker days |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [FoodMart CSV files](#1-foodmart-csv-files-star-schema) (8 files) | 7 KB – 6.2 MB each | 269,720 transaction rows + 5 lookup tables + returns | Power Query append, From Folder, merges, star schema, Power Pivot and DAX | 18, 19, 21, 23 |
+| 2 | [NYCCollisions.xlsx](#2-nyccollisionsxlsx-large-pivottable-practice) | 24.1 MB | 238,421 × 18 | Large PivotTables, date grouping, PivotCharts, performance | 11, 12, 24 |
+| 3 | [PivotTable Case Studies](#3-pivottable-case-studies-workbook) | 30.5 MB (+51.6 MB completed) | 10 datasets, 237 to 129,971 rows | PivotTable drills across many domains, with worked solutions | 11, 12, 25 |
+| 4 | [LAXFlights.xlsx](#4-laxflightsxlsx-lookups-and-pivottables) | 0.47 MB | Flights 4,985 × 15; Airports 76 × 10 | XLOOKUP between sheets, merges, PivotTables, delays and cancellations | 9, 11, 12, 18 |
+| 5 | [FoodMart-Data-Model-COMPLETE.xlsx](#5-foodmart-data-model-complete-reference-workbook) | 4.5 MB | Completed model with PivotTables | Checking your own FoodMart model and measures | 21 |
+| 6 | [Sales opportunities, world development, restaurant checks](#6-more-modern-excel-foundations-workbooks) | 21 KB – 0.64 MB | 267 to 8,800 rows | PivotTable reports, funnels, charts | 11–13 |
+| 7 | [Maven Roasters (Advanced DAX) CSVs](#7-maven-roasters-advanced-dax-data-files) | 0.5 KB – 45.6 MB | Sales by Store 907,841 × 13 | Stretch: large Data Model, time intelligence | After Day 25 |
+| 8 | [Data Prep & EDA course files](#8-data-prep--eda-course-files) | small | e.g. Book sales 13–19 rows per month | Small append/merge drills, cleaning concepts | 17, 18 |
+
+---
+
+## 1. FoodMart CSV files (star schema)
+
+Folder: [foodmartcsvfiles](https://github.com/yash9614/dapz/tree/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles)
+
+| File | Size | Rows × columns | Grain | Key columns |
+| --- | --- | --- | --- | --- |
+| [FoodMart-Transactions-1997.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/FoodMart-Transactions-1997.csv) | 2.9 MB | 86,837 × 6 | One product line per transaction (1 Jan – 30 Dec 1997) | `transaction_date`, `stock_date`, `product_id`, `customer_id`, `store_id`, `quantity` |
+| [FoodMart-Transactions-1998.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/FoodMart-Transactions-1998.csv) | 6.2 MB | 182,883 × 6 | Same columns (1 Jan – 30 Dec 1998) | same as above |
+| [FoodMart-Returns-1997-1998.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/FoodMart-Returns-1997-1998.csv) | 134 KB | 7,087 × 4 | One returned product per store and day | `return_date`, `product_id`, `store_id`, `quantity` |
+| [Product-Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/Product-Lookup.csv) | 103 KB | 1,560 × 9 | One product | `product_id`, `product_brand`, `product_name`, `product_sku`, `product_retail_price`, `product_cost`, `product_weight`, `recyclable`, `low_fat` |
+| [Customer-Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/Customer-Lookup.csv) | 1.6 MB | 10,281 × 20 | One customer | `customer_id`, `first_name`, `last_name`, `customer_city`, `customer_state_province`, `customer_country`, `birthdate`, `yearly_income`, `member_card`, … |
+| [Store-Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/Store-Lookup.csv) | 2.9 KB | 24 × 13 | One store | `store_id`, `region_id`, `store_type`, `store_name`, `store_city`, `store_state`, `store_country`, `total_sqft`, … |
+| [Region-Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/Region-Lookup.csv) | 2.8 KB | 109 × 3 | One region | `region_id`, `sales_district`, `sales_region` |
+| [Calendar-Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/foodmartcsvfiles/Calendar-Lookup.csv) | 7.3 KB | 730 × 1 | One day (1 Jan 1997 – 31 Dec 1998) | `date` |
+
+Together these files form a **star schema**: `Transactions` is the fact table, and Product, Customer, Store and Calendar are dimensions. `Region` is reached through `Store` (`Store-Lookup[region_id]` → `Region-Lookup[region_id]`), which makes it a snowflake. Every `product_id`, `customer_id` and `store_id` in the transaction files matches a lookup row, so merges should have no unmatched keys. The transaction files have **no price or revenue column**; revenue is `quantity` × `product_retail_price` from the product lookup.
+
+**Drills**
+
+- **Day 18 (append / From Folder):** put the two transaction files in one folder and combine them with From Folder (or append them as two queries). Expect 86,837 + 182,883 = **269,720** rows and a total `quantity` of **833,489**.
+- **Day 18 (merge):** merge the combined transactions with `Product-Lookup` on `product_id` (Left Outer), expand `product_retail_price` and `product_cost`, and add `Revenue = quantity × product_retail_price`. Expected total revenue: **1,764,546.44** (1997: 565,238.13; 1998: 1,199,308.31).
+- **Day 19 (parameters):** replace the hardcoded folder path with a folder-path parameter, then point it at a moved copy of the folder and refresh.
+- **Day 21 (Power Pivot / DAX):** load all tables to the Data Model and build the relationships. Worked measures are in [Day 21 of the tracker](excel_tracker.md#day-21--foodmart-power-pivot-and-dax-extension).
+- **Day 23 (capstone alternative):** build a FoodMart report end to end: folder import, merges, Data Model, PivotTable dashboard and Checks sheet.
+
+> The `powe_Bi/mavenmarketcsvfiles` folder in dapz (`MavenMarket_*.csv`) holds **byte-identical copies** of these eight FoodMart files under different names. Use either folder, not both.
+
+## 2. NYCCollisions.xlsx (large PivotTable practice)
+
+- File: [NYCCollisions.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/NYCCollisions.xlsx) (24.1 MB), sheet *Data*: **238,421 × 18**.
+- Columns: `Collision ID`, `Date`, `Time`, `Borough`, `Street Name`, `Cross Street`, `Latitude`, `Longitude`, `Contributing Factor`, `Vehicle Type`, `Persons Injured`, `Persons Killed`, `Pedestrians Injured`, `Pedestrians Killed`, `Cyclists Injured`, `Cyclists Killed`, `Motorists Injured`, `Motorists Killed`.
+- Grain: one collision (`Collision ID` is unique). Dates run from 1 Jan 2021 to 9 Apr 2023. `Borough` is blank on 7,197 rows, which is useful for practising how blanks appear in PivotTables.
+- Completed version: [NYCCollisions_COMPLETE.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/Completed%20Workbooks/NYCCollisions_COMPLETE.xlsx) (41.5 MB) adds *Seasonality*, *Heatmap* and *Causes* PivotTable sheets.
+
+**Drills**
+
+- **Day 11:** PivotTable of collisions by `Borough`, grouped by year and month of `Date`; show collisions as % of column total.
+- **Day 12:** PivotChart of monthly collisions, a slicer for `Borough`, and a timeline for `Date`; sum `Persons Injured` by `Contributing Factor` and rank the top 10.
+- **Day 24:** compare file size and refresh time when the data is loaded to a worksheet Table vs the Data Model.
+
+## 3. PivotTable Case Studies workbook
+
+- File: [PivotTable+Case+Studies.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Data%20Analysis%20with%20Excel%20Pivot%20Tables/PivotTable%2BCase%2BStudies.xlsx) (30.5 MB), with 10 datasets on separate sheets. Completed version with a PivotTable sheet per case: [PivotTable+Case+Studies_COMPLETE.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Data%20Analysis%20with%20Excel%20Pivot%20Tables/PivotTable%2BCase%2BStudies_COMPLETE.xlsx) (51.6 MB).
+
+| Sheet | Rows × columns | Good for |
+| --- | --- | --- |
+| U.S. Voters (2012) | 255 × 6 | % of total, ratios of summed columns |
+| San Francisco Salaries | 24,285 × 7 | Grouping pay bands, averages by job title and year |
+| Shark Attack Records | 5,292 × 14 | Counts by country, activity; date grouping |
+| Stock Market Data | 29,440 × 7 | Date grouping by month/quarter, filters on `Symbol` |
+| Baseball Team Stats | 624 × 29 | Many numeric fields, league/division breakdowns |
+| San Diego Burrito Ratings | 237 × 16 | Averages of rating columns |
+| Daily Weather Conditions | 363 × 7 | Min/max/average by month |
+| Spartan Race Facebook Posts | 393 × 11 | Counts by post type, hour of post |
+| Apple App Data | 7,197 × 14 | Grouping prices, counts by genre |
+| Wine Tasting Scores | 129,971 × 13 | Large-volume PivotTable, average points by country/variety |
+
+**Drills:** Days 11–12, pick two or three sheets and build the PivotTable yourself before opening the COMPLETE workbook. **Day 25:** use an unused sheet as an unseen timed case.
+
+## 4. LAXFlights.xlsx (lookups and PivotTables)
+
+- File: [LAXFlights.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/LAXFlights.xlsx) (0.47 MB).
+  - *Flights*: **4,985 × 15**: `Date`, `Flight`, `Airline`, `Origin`, `Destination`, `Scheduled Departure`, `Departure`, `Departure Delay`, `Length (min)`, `Distance`, `Scheduled Arrival`, `Arrival`, `Arrival Delay`, `Cancelled`, `Cancellation Reason`. All flights in 2015, 12 airlines, 53 cancelled.
+  - *Airports*: **76 × 10**: `IATA Code`, `Airport Name`, `Address`, `City`, `State`, `Zip Code`, `Year Opened`, `Contact Email`, `First Name`, `Last Name`. Every `Destination` code is in `IATA Code`.
+  - *2016 Forecasts*: a small formatted layout sheet.
+- Completed version: [LAXFlights_COMPLETE.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/Completed%20Workbooks/LAXFlights_COMPLETE.xlsx).
+
+**Drills**
+
+- **Day 9:** XLOOKUP `Destination` into *Airports* to bring back `City` and `State`.
+- **Day 18:** do the same with a Power Query merge and compare.
+- **Days 11–12:** PivotTable of flights and average `Departure Delay` by `Airline`; cancelled flights by `Cancellation Reason`; group `Date` by month.
+
+## 5. FoodMart-Data-Model-COMPLETE (reference workbook)
+
+- File: [FoodMart-Data-Model-COMPLETE.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Business%20Intelligence%20w%20Power%20Query%20%26%20DAX/FoodMart-Data-Model-COMPLETE.xlsx) (4.5 MB). A completed Power Query + Data Model workbook built from the FoodMart CSVs. Its queries combine the transaction files with **From Folder**, and its PivotTable sheets (*Pivot*, *RANKX*, *Time Intelligence*, *Price Threshold*, *Age Threshold*) use measures such as Total Quantity, Total Transactions, Total Revenue, Total Cost and Profit.
+- The queries point to the course author's own folder (`C:\Users\Chris\Desktop\FoodMart Data\`), so a refresh on your machine will fail until you change the source paths. That is itself a good **Day 19** exercise in why file-path parameters matter.
+- Use it to compare with your own Day 21 model after you have tried building it.
+
+## 6. More Modern Excel Foundations workbooks
+
+| File | Size | Sheets and size | Good for |
+| --- | --- | --- | --- |
+| [SalesOpportunities.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/SalesOpportunities.xlsx) | 0.64 MB | *Sheet1* 8,800 × 15 (`Opportunity ID`, `Sales Agent`, `Sales Manager`, `Region`, `Product`, `Deal Stage`, `Deal Won`, `Close Date`, `Close Value`, …) | PivotTable reports by agent/region, win rates, funnels ([completed](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/Completed%20Workbooks/SalesOpportunities_COMPLETE.xlsx)) |
+| [WorldDevelopment.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/WorldDevelopment.xlsx) | 0.29 MB | *Sheet1* 4,004 × 8 (`Country Name`, `Year`, `Life Expectancy`, `Population`, `GDP`, …) | Charts from PivotTables, scatterplots ([completed](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/Completed%20Workbooks/WorldDevelopment_COMPLETE.xlsx)) |
+| [RestaurantChecks.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/RestaurantChecks.xlsx) | 21 KB | *Sheet1* 267 × 9 (`Date`, `Day`, `Time`, `Party Size`, `Total Bill`, `Tip %`, `Cash`, `Server`) | Small, quick PivotTable and chart warm-up ([completed](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Learn%20Modern%20Excel%20for%20Data%20Analysis/Microsoft%2BExcel%2BFoundations/Completed%20Workbooks/RestaurantChecks_COMPLETE.xlsx)) |
+| [IMDb+Movie+Database.xlsx](https://github.com/yash9614/dapz/blob/main/Microsoft%20Excel%20Data%20Analysis%20with%20Excel%20Pivot%20Tables/IMDb%2BMovie%2BDatabase.xlsx) | 0.47 MB | *IMDb Movie Database* 3,725 × 18 | PivotTables on movie genre, year, revenue |
+
+## 7. Maven Roasters Advanced DAX data files
+
+Folder: [Advanced DAX Data Files](https://github.com/yash9614/dapz/tree/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files). A second star schema from a Power BI course; the modelling and DAX ideas carry over to Power Pivot.
+
+| File | Size | Rows × columns |
+| --- | --- | --- |
+| [Sales by Store.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Sales%20by%20Store.csv) | 45.6 MB | 907,841 × 13 (`transaction_id`, `transaction_date`, `store_id`, `staff_id`, `customer_id`, `product_id`, `quantity_sold`, `unit_price`, …) |
+| [Food Inventory.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Food%20Inventory.csv) | 0.89 MB | 27,649 × 6 |
+| [Customer Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Customer%20Lookup.csv) | 177 KB | 2,251 × 9 |
+| [Product Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Product%20Lookup.csv) | 10.6 KB | 86 × 14 (has a trailing empty column) |
+| [Product Lookup (Updated).csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Product%20Lookup%20%28Updated%29.csv) | 10.6 KB | 87 × 13 |
+| [Calendar.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Calendar.csv) | 53 KB | 850 × 10 |
+| [4-5-4 Calendar.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/4-5-4%20Calendar.csv) | 64 KB | 1,092 × 12 (fiscal 4-5-4 calendar) |
+| [Employee Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Employee%20Lookup.csv) | 2.5 KB | 55 × 6 |
+| [Store Lookup.csv](https://github.com/yash9614/dapz/blob/main/Microsoft%20Power%20BI%20Desktop%20Advanced%20DAX%20for%20Data%20Analysis/Advanced%20DAX%20Data%20Files/Store%20Lookup.csv) | 0.5 KB | 4 × 11 |
+
+**Stretch use (after Day 25):** load `Sales by Store` to the Data Model only (907k rows is too big to work with comfortably on a sheet), relate it to the lookups and calendar, and practise time-intelligence measures. `Product Lookup.csv` and `Product Lookup (Updated).csv` are a nice pair for testing what happens when a dimension gains a row.
+
+## 8. Data Prep & EDA course files
+
+From the Maven *Data Science in Python – Data Prep & EDA* course. The files are small, but a few suit Excel drills:
+
+- [Book_Sales_April.xlsx](https://github.com/yash9614/dapz/blob/main/Natural%20Language%20Processing%20in%20Python/Data%2BScience%2Bin%2BPython%2B-%2BData%2BPrep%2B%26%2BEDA/Data/Book_Sales_April.xlsx) (13 rows), [Book_Sales_May.xlsx](https://github.com/yash9614/dapz/blob/main/Natural%20Language%20Processing%20in%20Python/Data%2BScience%2Bin%2BPython%2B-%2BData%2BPrep%2B%26%2BEDA/Data/Book_Sales_May.xlsx) (18 rows), [Book_Sales_June.xlsx](https://github.com/yash9614/dapz/blob/main/Natural%20Language%20Processing%20in%20Python/Data%2BScience%2Bin%2BPython%2B-%2BData%2BPrep%2B%26%2BEDA/Data/Book_Sales_June.xlsx) (19 rows): same 9 columns (`Purchase ID`, `Customer ID`, `Book`, `Audience`, `Genre`, `Price`, `Book Rating`, `Purchase Location`, `Purchase Date`). A small From Folder append drill if you want something lighter than FoodMart.
+- The cleaning and EDA notebooks (missing data, inconsistent text, duplicates, outliers, group by, concat and merge) describe the same checks you do in Power Query and on a Checks sheet. Useful background if you also work in pandas; not needed for the Excel track.
+
+---
+
+## Not recommended for this Excel track
+
+- **MavenMarket CSVs** (`powe_Bi/mavenmarketcsvfiles`): duplicates of the FoodMart files.
+- **AdventureWorks raw data** (`powe_Bi/AdventureWorks+Raw+Data`): only macOS `._` metadata files (176–276 bytes) are committed; the CSVs themselves are missing.
+- **Power BI files** (`.pbix`) and **course PDFs**: useful for Power BI study, but they can't be opened in Excel or are course slides. Nothing here is copied into this repo.
+- **NLP, unsupervised learning and ML demo files**: built for machine learning in Python, not Excel analysis.
+- **Demo vs COMPLETE workbook pairs** in the Advanced Formulas course: extra formula practice, but they overlap with the Excel 101–103 files already in this repo.
